@@ -25,4 +25,10 @@ mvn package
   mkdir my-apache-project Step 
  cd my-apache-project Step 
  nano index.html 
-
+nano Dockerfile 
+FROM httpd:2.4 
+COPY index.html /usr/local/apache2/htdocs/ 
+None sudo docker build -t image-example . 
+sudo docker images 
+sudo docker run -p 8080:80 -d image name  
+sudo docker ps 
